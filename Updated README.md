@@ -33,5 +33,5 @@ Evoluir constantemente como desenvolvedor, construir projetos práticos, compart
 
 **Sempre aprendendo. Sempre evoluindo.**
 
-
+[![Estatísticas helberth lucius](https://github-stats-extended.vercel.app/api?username=helberthlucius)](https://github.com/stats-organization/github-stats-extended)
 
